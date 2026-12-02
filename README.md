@@ -1,4 +1,4 @@
 # test
-Testing GitHub
-Editing README
-Testing on website
+Testing GitHub. 
+Editing README. 
+Testing on website. 
